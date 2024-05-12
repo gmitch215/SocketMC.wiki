@@ -1,0 +1,89 @@
+Welcome to the SocketMC wiki! This will show you how to use the library.
+
+## 📥 Installation
+
+[![GitHub branch checks state](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml/badge.svg)](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml)
+![GitHub](https://img.shields.io/github/license/gmitch215/SocketMC)
+![GitHub issues](https://img.shields.io/github/issues/gmitch215/SocketMC)
+
+### Prerequisites
+
+All players on your server must have the SocketMC mod installed. 
+You can download them from the following locations:
+
+- [Modrinth](https://modrinth.com/mod/socketmc)
+- [Jenkins CI](https://ci.codemc.io/job/gmitch215/job/SocketMC/)
+- [GitHub Releases](https://github.com/gmitch215/SocketMC/releases/latest)
+
+### In your Plugin
+
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/gmitch215/SocketMC)
+
+
+<details>
+    <summary>Maven</summary>
+
+```xml
+<project>
+    
+    <!-- Import CodeMC Repo -->
+    
+    <repositories>
+        <repository>
+            <id>codemc-snapshots</id>
+            <url>https://repo.codemc.io/repository/maven-snapshots/</url>
+        </repository>
+    </repositories>
+    
+    <dependencies>
+        <dependency>
+            <groupId>me.gamercoder215.socketmc</groupId>
+            <artifactId>socketmc-spigot</artifactId>
+            <version>[VERSION]</version>
+        </dependency>
+        
+        <!-- Alternatively, use the Paper Build -->
+        <dependency>
+            <groupId>me.gamercoder215.socketmc</groupId>
+            <artifactId>socketmc-paper</artifactId>
+            <version>[VERSION]</version>
+        </dependency>
+    </dependencies>
+    
+</project>
+```
+</details>
+
+<details>
+    <summary>Gradle (Groovy)</summary>
+
+```gradle
+repositories {
+    maven { url 'https://repo.codemc.io/repository/maven-snapshots/' }
+}
+
+dependencies {
+    implementation 'me.gamercoder215.socketmc:socketmc-spigot:[VERSION]'
+    
+    // Alternatively, use the Paper Build
+    implementation 'me.gamercoder215.socketmc:socketmc-paper:[VERSION]'
+}
+```
+</details>
+
+<details>
+    <summary>Gradle (Kotlin DSL)</summary>
+
+```kotlin
+repositories {
+    maven(url = "https://repo.codemc.io/repository/maven-snapshots/")
+}
+
+dependencies {
+    implementation("me.gamercoder215.socketmc:socketmc-spigot:[VERSION]")
+    
+    // Alternatively, use the Paper Build
+    implementation("me.gamercoder215.socketmc:socketmc-paper:[VERSION]")
+}
+```
+</details>
