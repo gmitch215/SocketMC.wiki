@@ -1,5 +1,4 @@
-Welcome to the SocketMC wiki! This will show you how to use the library.
-
+Welcome to the SocketMC wiki! This will show you the basics of using the library.
 ## 📥 Installation
 
 [![GitHub branch checks state](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml/badge.svg)](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml)
