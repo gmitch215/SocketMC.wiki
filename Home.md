@@ -1,7 +1,5 @@
 Welcome to the SocketMC wiki! This will show you the basics of using the library.
 
-**Detailed Wiki**: [https://docs.gmitch215.xyz/socketmc/](https://docs.gmitch215.xyz/socketmc/)
-
 ## 📥 Installation
 
 [![GitHub branch checks state](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml/badge.svg)](https://github.com/gmitch215/SocketMC/actions/workflows/build.yml)
@@ -21,6 +19,8 @@ You can download them from the following locations:
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/gmitch215/SocketMC)
 [![Static Badge](https://img.shields.io/badge/documentation-javadoc-yellow)](https://socketmc.gmitch215.xyz/)
+[![Static Badge](https://img.shields.io/badge/wiki-github-dgreen)](https://github.com/gmitch215/SocketMC/wiki)
+[![Static Badge](https://img.shields.io/badge/detailed_wiki-gitbook-dgreen)](https://docs.gmitch215.xyz/socketmc/)
 
 <details>
     <summary>Maven</summary>
