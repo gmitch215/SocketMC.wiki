@@ -1,12 +1,10 @@
 SocketMC automatically creates experimental versions on each push. You can view how to use them below.
 
-## For Users (Mod Only)
-
-### [Jenkins](https://ci.codemc.io/job/gmitch215/job/SocketMC/)
+## [Jenkins](https://ci.codemc.io/job/gmitch215/job/SocketMC/)
 
 Builds published to the `master` by the commit are available on the [Jenkins Pipeline](https://ci.codemc.io/job/gmitch215/job/SocketMC/). This is usually the primary download source for hotfixes, and not versions that are currently in development.
 
-### GitHub Packages
+## GitHub Packages
 
 You can download mod files without logging in by the commit using GitHub Packages.
 
@@ -24,7 +22,7 @@ You can download mod files without logging in by the commit using GitHub Package
 
 The file you have downloaded should be your mod jar.
 
-### GitHub Actions
+## GitHub Actions
 
 > [!NOTE]
 > This requires you to be logged in to a GitHub Account.
@@ -45,18 +43,45 @@ Your mod jar is located in the `mod` -> `{platform}` -> `build` -> `libs` folder
 For example, the fabric mod is located in `mod/fabric/build/libs` folder.
 ![image](https://github.com/user-attachments/assets/8de127ab-8bdb-443f-92aa-bd614b33abce)
 
+## Building from Source
 
+You can build SocketMC from your own source.
 
-## For Developers
+### Prerequisites
 
-Builds are published on [GitHub Packages](https://github.com/gmitch215/SocketMC/packages/) by the commit. They are used in the same version format, except that the GitHub commit hash is now apart of the version string.
+- [Git](https://git-scm.com)
+- [Java 21](https://adoptium.net)
 
-For example:
+### Setup
 
-```xml
-<dependency>
-  <groupId>xyz.gmitch215.socketmc</groupId>
-  <artifactId>socketmc-core</artifactId>
-  <version>1.21-0.3.0-b801a6d</version>
-</dependency>
+1. Open your computer terminal.
+
+2. Run the following commands:
+
+```bash
+git clone https://github.com/gmitch215/SocketMC
+cd SocketMC
 ```
+
+3. Select the specified commit / branch to use.
+
+```bash
+# Selects the 'ver/1.21-0.3.1' development branch
+git checkout ver/1.21-0.3.1 
+
+# Selects the '279fdb9' commit
+git checkout 279fdb9
+```
+
+4. Build the project.
+
+```bash
+# On Windows
+gradlew build
+
+# On Linux/macOS
+./gradlew build
+```
+
+5. Wait for the project to finish building.
+6. Your mod files are located in the `mod/{flavor}/build/libs` folder, and named `socketmc-{version}.jar`.
