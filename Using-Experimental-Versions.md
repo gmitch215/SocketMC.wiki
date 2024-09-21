@@ -1,5 +1,8 @@
 SocketMC automatically creates experimental versions on each push. You can view how to use them below.
 
+> [!NOTE]
+> Mods are **backwards compatible** with their plugin counterparts, meaning that **newer** mod versions can work with **older** plugin libraries. They also do not need to be on the same Minecraft version.
+
 ## [Jenkins](https://ci.codemc.io/job/gmitch215/job/SocketMC/)
 
 Builds published to the `master` by the commit are available on the [Jenkins Pipeline](https://ci.codemc.io/job/gmitch215/job/SocketMC/). This is usually the primary download source for hotfixes, and not versions that are currently in development.
